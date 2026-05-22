@@ -31,7 +31,7 @@
     "jose": "^5.9.0",
     "nanoid": "^5.0.0",
     "prettier": "^3.4.0",
-    "turbo": "^2.3.0",
+    "turbo": "^2.9.14",
     "tweetnacl": "^1.0.3",
     "tweetnacl-util": "^0.15.1",
     "typescript": "^5.7.0",
